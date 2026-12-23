@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+   <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="contact-section">
+    <h2>Send a Message</h2>
+
+    <textarea id="message" maxlength="100"
+        placeholder="Write your message"></textarea>
+
+    <p>Characters: <span id="charCount">0</span></p>
+
+    <p>Remaining characters: <span id="remaining">100</span></p>
+
+    <button type="button" onclick="clearMessage()">Clear Message</button>
+
+    <button type="button" onclick="submitMessage()">Submit Message</button>
+</div>
+
+    <div class="card">
+
+        <img src="images/profile.jpg" alt="My Profile Photo" class="profile-photo">
+        <h1 id="home">Welcome to My Website!</h1>
+
+       <h2 id="about">About Me</h2>
+       <h3>Current Date and Time:</h3>
+       <p id="dateTime"></p>
+       <h3>Page Visits:</h3>
+<p id="visits"></p>
+       <button onclick="toggleMode()">Dark / Light Mode</button>
+       <p id="demo">I am learning Full Stack Development.</p>
+
+<button onclick="changeText()">Change Text</button>
+<button onclick="showMessage()">Click Me</button>
+        <p>Hello! My name is PGouda07.</p>
+    
+
+        <p>I am studying Full Stack Development.</p>
+        <p>I LOVE LEARNING NEW TECHNOLOGIES.</p>
+
+        <h2 id="skills">My Skills</h2>
+
+<div class="skill">
+    <p>HTML</p>
+    <div class="progress">
+        <div class="progress-bar html">70%</div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>CSS</p>
+    <div class="progress">
+        <div class="progress-bar css">60%</div>
+    </div>
+</div>
+
+<div class="skill">
+    <p>JavaScript</p>
+    <div class="progress">
+        <div class="progress-bar javascript">40%</div>
+    </div>
+</div>
+
+        <h2>My Goal</h2>
+        <a href="documents/resume.pdf" download>
+    <button type="button">Download My Resume</button>
+</a>
+        <h2 id="projects">My Projects</h2>
+
+<div class="project-card">
+    <h3>Personal Portfolio Website</h3>
+    <p>
+        I created my personal website using HTML, CSS and JavaScript.
+    </p>
+    <button onclick="showProject()">View Project</button>
+</div>
+
+<div class="project-card">
+    <h3>Student Management System</h3>
+    <p>
+        A project to manage student details and information.
+    </p>
+    <button onclick="showProject()">View Project</button>
+</div>
+
+        <p>I want to become a Full Stack Developer.</p>
+
+        
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=pgoudapatilgudadur@gmail.com"
+   class="contact-button"
+   id="contact"
+   target="_blank">
+    Contact Me
+    </a>
+    <div class="social-links">
+
+    <a href="https://www.linkedin.com/" target="_blank">
+        LinkedIn
+    </a>
+
+    <a href="https://github.com/" target="_blank">
+        GitHub
+    </a>
+
+</div>
+</a>
+    </div>
+    <footer>
+    <p>© 2026 PGouda07. All Rights Reserved.</p>
+    <p>Created with HTML, CSS and JavaScript.</p>
+</footer>
+    <button onclick="scrollToTop()">Back to Top ↑</button>
+<script src="script.js"></script>
+</body>
+</html>
